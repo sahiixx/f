@@ -1,0 +1,14 @@
+# Dependencies (pnpm store — never commit)
+node_modules/
+.pnpm/
+.wrangler/
+.dev.vars
+
+# Build / cache
+.mf/
+.cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
