@@ -1,13 +1,21 @@
 {
   "name": "f",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "deploy": "wrangler deploy",
     "start": "wrangler dev",
-    "dev": "wrangler dev"
+    "dev": "wrangler dev",
+    "mcp": "wrangler dev --test-scheduled"
+  },
+  "dependencies": {
+    "fastmcp": "1.19.0",
+    "zod": "^3.25.76",
+    "effect": "^3.12.7",
+    "@valibot/to-json-schema": "^0.1.0"
   },
   "devDependencies": {
-    "wrangler": "^4.107.0"
+    "wrangler": "^4.112.0"
   }
 }
