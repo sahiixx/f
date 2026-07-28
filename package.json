@@ -13,9 +13,9 @@
     "fastmcp": "1.19.0",
     "zod": "^3.25.76",
     "effect": "^3.12.7",
-    "@valibot/to-json-schema": "^0.1.0"
+    "@valibot/to-json-schema": "^1.7.1"
   },
   "devDependencies": {
-    "wrangler": "^4.112.0"
+    "wrangler": "^4.114.0"
   }
 }
